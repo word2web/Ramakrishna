@@ -10,11 +10,17 @@
 * { box-sizing: border-box; }
 
 body {
-  margin: 0;
-  font-family: system-ui, -apple-system, sans-serif;
+ margin: 0;
+  font-family: 'Source Serif 4', Georgia, serif;
   background: var(--bg);
   color: var(--ink);
-  line-height: 1.65;
+  line-height: 1.72;
+  font-size: 1.05rem;
+}
+h1, h2, h3, .reading-panel h1, .reading-panel h3 {
+  font-family: 'Marcellus', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
 }
 
 .site-header {
@@ -58,6 +64,7 @@ button:hover { border-color: var(--accent); }
 }
 
 .calendar-panel, .reading-panel {
+  font-family: system-ui, -apple-system, sans-serif;
   background: var(--panel);
   border: 1px solid var(--border);
   border-radius: 10px;
