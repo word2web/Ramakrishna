@@ -1,6 +1,6 @@
 # Daily Reading — *The Gospel of Sri Ramakrishna*
 
-An evergreen, zero-build static web companion for daily selections from *The Gospel of Sri Ramakrishna*, published on GitHub Pages.
+An evergreen, zero-build static web companion for daily selections from *The Gospel of Sri Ramakrishna*, published on GitHub Pages. Enjoy.
 
 ## About
 
