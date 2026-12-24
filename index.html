@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Reading — The Gospel of Sri Ramakrishna</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <h1>Daily Reading</h1>
+      <p class="subtitle">The Gospel of Sri Ramakrishna — Evergreen Companion</p>
+    </div>
+    <nav class="controls" aria-label="Reading navigation">
+      <button id="prev-day" type="button">← Previous</button>
+      <button id="today-btn" type="button">Today</button>
+      <button id="next-day" type="button">Next →</button>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <aside class="calendar-panel">
+      <div class="month-bar">
+        <button id="prev-month" type="button" aria-label="Previous month">‹</button>
+        <h2 id="month-label"></h2>
+        <button id="next-month" type="button" aria-label="Next month">›</button>
+      </div>
+      <div class="weekdays" aria-hidden="true">
+        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+      </div>
+      <div id="calendar-grid" class="calendar-grid" role="grid"></div>
+      <p class="legend"><span class="dot"></span> Reading available</p>
+    </aside>
+
+    <article id="reading" class="reading-panel" aria-live="polite">
+      <p>Loading today’s reading…</p>
+    </article>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
